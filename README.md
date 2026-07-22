@@ -117,7 +117,7 @@ If given additional development time, the following enhancements would be added:
 
 ## 📦 Submission Details
 
-- **GitHub Repository**: [https://github.com/your-username/accredian-enterprise](https://github.com/your-username/accredian-enterprise)
+- **GitHub Repository**: [https://github.com/your-username/accredian-enterprise](https://github.com/Arpit554/accredian-enterprise)
 - **Live Vercel Deployment**: Prepare by connecting this repo to Vercel (zero config required).
 
 *Built with passion for the Accredian Enterprise Engineering Assignment.*
